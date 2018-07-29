@@ -7,3 +7,9 @@
 | 书籍|
 | ------------- |
 |[伊索寓言](https://www.thn21.com/Article/chang/19388.html)|
+|[安徒生童话](https://www.sbkk88.com/mingzhu/waiguowenxuemingzhu/antusheng/)|
+|[格林童话](https://www.sbkk88.com/mingzhu/waiguowenxuemingzhu/gelintonghua/)|
+|[王尔德童话](http://www.readers365.com/61/index57.htm)|
+|[一千零一夜](https://www.sbkk88.com/mingzhu/waiguowenxuemingzhu/1001ye/)|
+|[儒勒·凡尔纳作幻小说作品全集](https://www.kanunu8.com/files/writer/1604.html)|
+|[十万个为什么](http://www.daocaorenshuwu.com/book/shiwangeweishime/)|
