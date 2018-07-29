@@ -3,7 +3,7 @@
 | ------------- |----:|----:|--------:|--------:|
 | [二年级下册](https://github.com/tiemann45/chinese_reading/wiki/%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C)      | 32 | 6|20180616 ||
 
-# 寓言
+# 童话寓言
 | 书籍|
 | ------------- |
 |[伊索寓言](https://www.thn21.com/Article/chang/19388.html)|
@@ -12,4 +12,11 @@
 |[王尔德童话](http://www.readers365.com/61/index57.htm)|
 |[一千零一夜](https://www.sbkk88.com/mingzhu/waiguowenxuemingzhu/1001ye/)|
 |[儒勒·凡尔纳作幻小说作品全集](https://www.kanunu8.com/files/writer/1604.html)|
+# 自然科学
+| 书籍|
+| ------------- |
 |[十万个为什么](http://www.daocaorenshuwu.com/book/shiwangeweishime/)|
+|[趣味物理学](http://www.yuedu88.com/quweiwulixue/)|
+|[]()|
+|[]()|
+
