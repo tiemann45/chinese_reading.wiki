@@ -4,6 +4,10 @@
 | [二年级下册](https://github.com/tiemann45/chinese_reading/wiki/%E4%BA%8C%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C)      | 32 | 6|20180616 ||
 | [三年级上册](https://github.com/tiemann45/chinese_reading/wiki/%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C)      | 32 | | ||
 | [三年级下册](https://github.com/tiemann45/chinese_reading/wiki/%E4%B8%89%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C)      | 32 | | ||
+| [四年级上册](https://github.com/tiemann45/chinese_reading/wiki/%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C)      | 32 | | ||
+| [四年级下册](https://github.com/tiemann45/chinese_reading/wiki/%E5%9B%9B%E5%B9%B4%E7%BA%A7%E4%B8%8B%E5%86%8C)      | 32 | | ||
+| [五年级上册](https://github.com/tiemann45/chinese_reading/wiki/%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C)      | 32 | | ||
+| [五年级下册](https://github.com/tiemann45/chinese_reading/wiki/%E4%BA%94%E5%B9%B4%E7%BA%A7%E4%B8%8A%E5%86%8C)      | 32 | | ||
 
 # 童话寓言
 | 书籍|
