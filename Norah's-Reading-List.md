@@ -32,3 +32,4 @@
 | 文章|
 | ------------- |
 |[看电视对孩子的负面影响](https://www.jianshu.com/p/4fc430277037)|
+|[五个提高学习效率的方法](https://www.jianshu.com/p/388208dac5ed)|
