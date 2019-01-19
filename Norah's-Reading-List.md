@@ -33,3 +33,4 @@
 | ------------- |
 |[看电视对孩子的负面影响](https://www.jianshu.com/p/4fc430277037)|
 |[五个提高学习效率的方法](https://www.jianshu.com/p/388208dac5ed)|
+|[新研究：自我解释的学习效果更好](https://www.ljsw.io/dedao/2018-12-21/AwK.html)|
