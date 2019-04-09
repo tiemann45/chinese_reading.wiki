@@ -21,7 +21,7 @@
 |[一千零一夜](https://www.sbkk88.com/mingzhu/waiguowenxuemingzhu/1001ye/)|
 |[儒勒·凡尔纳作幻小说作品全集](https://www.kanunu8.com/files/writer/1604.html)|
 |[世界神话故事大全](http://www.shenhuagushi.net/)|
-
+|[听故事学中文](http://www.learningchinesethroughstories.com)|
 # 自然科学
 | 书籍|
 | ------------- |
